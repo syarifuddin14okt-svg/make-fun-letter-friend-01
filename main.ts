@@ -8,6 +8,13 @@
 // hear their worth to the writer had not changed.
 // Revision 2: ended on trust ("still the person I trust") and a concrete
 // next step taken together, so the letter leaves them steadier, not fixed.
+// Revision 3: "Protect your clear head first; the market can wait" told
+// them what to protect; flipped it to "The market can wait; your clear
+// head can't" so the urgency lands on resting, not on the chart.
+// Critique: the close still leaned on a platitude ("a page, not your
+// whole story") and abstract trust. Revision 4: "One bad trade doesn't
+// rewrite who you are. You're still the person I'd call first" — the
+// unchanged relationship stated as a concrete choice, not a slogan.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -15,9 +22,9 @@ const text = `Hey,
 
 I know that hollow feeling — refreshing your wallet, hoping the number will change, telling everyone you're fine. I once checked a price in a bathroom so nobody would see my face. You're not foolish for hurting; you cared, and it went wrong fast.
 
-Please don't try to win it back tonight. That's how my first loss earned a second, bigger one. Close the app. Eat something. Sleep. Protect your clear head first; the market can wait. Tomorrow, when your hands are steady, we'll write down what rushed you and what you'll check next time.
+Please don't try to win it back tonight. That's how my first loss earned a second, bigger one. Close the app. Eat something. Sleep. The market can wait; your clear head can't. Tomorrow, when your hands are steady, we'll write down what rushed you and what you'll check next time.
 
-This mistake is a page, not your whole story. You're still the person I trust. Smaller, slower next time — and I'm here.
+One bad trade doesn't rewrite who you are. You're still the person I'd call first. Smaller, slower next time — and I'm here.
 
 — Me`;
 

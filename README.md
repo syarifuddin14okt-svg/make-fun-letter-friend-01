@@ -6,9 +6,9 @@
 >
 > I know that hollow feeling — refreshing your wallet, hoping the number will change, telling everyone you're fine. I once checked a price in a bathroom so nobody would see my face. You're not foolish for hurting; you cared, and it went wrong fast.
 >
-> Please don't try to win it back tonight. That's how my first loss earned a second, bigger one. Close the app. Eat something. Sleep. Protect your clear head first; the market can wait. Tomorrow, when your hands are steady, we'll write down what rushed you and what you'll check next time.
+> Please don't try to win it back tonight. That's how my first loss earned a second, bigger one. Close the app. Eat something. Sleep. The market can wait; your clear head can't. Tomorrow, when your hands are steady, we'll write down what rushed you and what you'll check next time.
 >
-> This mistake is a page, not your whole story. You're still the person I trust. Smaller, slower next time — and I'm here.
+> One bad trade doesn't rewrite who you are. You're still the person I'd call first. Smaller, slower next time — and I'm here.
 >
 > — Me
 
@@ -17,8 +17,9 @@
 It names the shame before offering anything, because that is what a first
 mistake actually feels like. Its one lesson — don't try to win it back
 tonight — is earned from the writer's own second loss, not handed down as
-advice. And it ends by returning the friend's worth to them: still trusted,
-not alone, with a smaller and slower next step they take together.
+advice. And it ends by returning the friend's worth to them as a concrete
+choice — still the person the writer would call first — not alone, with a
+smaller and slower next step they take together.
 
 ## Run
 
@@ -28,7 +29,7 @@ node main.ts
 MAKEFUN_OUTPUT_DIR=/tmp/letter-out node main.ts
 ```
 
-Writes the letter (669 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`,
+Writes the letter (665 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`,
 defaulting to `/output/entry.txt`, after validating it is 1–700 characters.
 
 ## License
